@@ -1,0 +1,4 @@
+{
+  "_note": "Shared content data (PRD US-003). The published research chapter set. Owner call 2026-12-26: the last remaining chapter (Copilot sandbox) was removed, so the set is empty and the research feature is switched off (SHOW_RESEARCH in src/data/research-pipeline.ts). Add a chapter here, with its practice snippet if any, to bring the section back.",
+  "chapters": []
+}
