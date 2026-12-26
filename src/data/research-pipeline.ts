@@ -60,7 +60,10 @@
  * Typed `boolean` (not the inferred literal) so BOTH branches stay type-checked
  * while the flag is off.
  */
-export const SHOW_RESEARCH: boolean = true;
+// Owner call 2026-12-26: the Copilot sandbox article was removed from the
+// site (it was the only chapter), so the whole research feature is off again
+// and its public screenshots were deleted.
+export const SHOW_RESEARCH: boolean = false;
 
 /** The five shared pipeline stages, in lifecycle order. */
 export type ResearchStage = 'hypothesis' | 'test' | 'exploit' | 'validate' | 'publish';
